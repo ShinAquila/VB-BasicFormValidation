@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Rivera - IT20 Coding Exercises\\FormValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91EE0054-153E-4888-8BC5-F708B3A38CAD}|FormValidation\\FormValidation.vbproj|c:\\rivera - it20 coding exercises\\formvalidation\\formvalidation\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{91EE0054-153E-4888-8BC5-F708B3A38CAD}|FormValidation\\FormValidation.vbproj|solutionrelative:formvalidation\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91EE0054-153E-4888-8BC5-F708B3A38CAD}|FormValidation\\FormValidation.vbproj|c:\\rivera - it20 coding exercises\\formvalidation\\formvalidation\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{91EE0054-153E-4888-8BC5-F708B3A38CAD}|FormValidation\\FormValidation.vbproj|solutionrelative:formvalidation\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 247,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Rivera - IT20 Coding Exercises\\FormValidation\\FormValidation\\Form1.vb",
+              "RelativeDocumentMoniker": "FormValidation\\Form1.vb",
+              "ToolTip": "C:\\Rivera - IT20 Coding Exercises\\FormValidation\\FormValidation\\Form1.vb*",
+              "RelativeToolTip": "FormValidation\\Form1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-25T05:11:42.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Rivera - IT20 Coding Exercises\\FormValidation\\FormValidation\\Form1.vb",
+              "RelativeDocumentMoniker": "FormValidation\\Form1.vb",
+              "ToolTip": "C:\\Rivera - IT20 Coding Exercises\\FormValidation\\FormValidation\\Form1.vb [Design]*",
+              "RelativeToolTip": "FormValidation\\Form1.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-25T05:03:58.643Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

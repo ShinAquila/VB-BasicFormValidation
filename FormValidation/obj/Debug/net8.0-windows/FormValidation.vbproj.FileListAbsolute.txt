@@ -1,0 +1,32 @@
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.exe
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.deps.json
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.runtimeconfig.json
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.dll
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.pdb
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.Form1.resources
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.vbproj.GenerateResource.cache
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.AssemblyInfo.vb
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.vbproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.dll
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\refint\FormValidation.dll
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.pdb
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\Documents\Avalonia\FormValidation\FormValidation\obj\Debug\net8.0-windows\ref\FormValidation.dll
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.exe
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.deps.json
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.runtimeconfig.json
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.dll
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\bin\Debug\net8.0-windows\FormValidation.pdb
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.Form1.resources
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.vbproj.GenerateResource.cache
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.AssemblyInfoInputs.cache
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.AssemblyInfo.vb
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.vbproj.CoreCompileInputs.cache
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.dll
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\refint\FormValidation.dll
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.pdb
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\FormValidation.genruntimeconfig.cache
+C:\Rivera - IT20 Coding Exercises\FormValidation\FormValidation\obj\Debug\net8.0-windows\ref\FormValidation.dll
